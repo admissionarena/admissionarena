@@ -1,33 +1,24 @@
-# 🎓 AdmissionArena | AI-Assisted Study Abroad Guidance
+# AdmissionArena
 
-**[AdmissionArena](https://admissionarena.com)** is an AI-driven international education and study-abroad guidance platform designed for prospective students worldwide. We help students navigate global university admissions, standardized test preparation, and financial planning through precision tools, data-backed insights, and structured guidance.
+**[AdmissionArena](https://admissionarena.com)** helps international students plan study abroad with practical calculators, official-source visa and cost figures, and exam practice. Your World. Your Degree. Your Arena.
 
----
+## Planning tools
 
-### 🚀 Study Abroad Planning Tools & Calculators
+- [Admission Chance Calculator](https://admissionarena.com/tools/admission-chance-calculator): see how your profile compares with typical requirements.
+- [Cost of Studying Abroad Calculator](https://admissionarena.com/tools/cost-of-studying-abroad-calculator): estimate tuition, living costs and visa funds, with sources and check dates.
+- [WES GPA Calculator](https://admissionarena.com/tools/wes-gpa-calculator): estimate a credit-weighted US-style GPA.
+- [IELTS Band Score Calculator](https://admissionarena.com/tools/ielts-band-score-calculator): turn section scores into an overall band.
+- [Student Visa Document Checklist](https://admissionarena.com/tools/student-visa-document-checklist): check your paperwork by destination.
+- [Scholarship Eligibility Checker](https://admissionarena.com/tools/scholarship-eligibility-checker) and [Student Loan EMI Calculator](https://admissionarena.com/tools/student-loan-emi-calculator).
 
-Plan your international education journey with data-driven precision:
+## Practice products
 
-- 📊 **[Admission Chance Calculator](https://admissionarena.com/tools/admission-chance-calculator)**  
-  Evaluate your academic profile, standardized test scores, work experience, and extracurriculars against university benchmarks to estimate your admission likelihood at top global institutions.
+- [AdmissionArena IELTS](https://admissionarena.com/ielts): IELTS practice with AI feedback on Writing and Speaking.
+- [Visa Prep](https://admissionarena.com/visa-prep): AI mock visa interviews for US F-1 and UK.
+- [Creator Partners](https://admissionarena.com/creators): a programme for people who advise students.
 
-- 📝 **[IELTS Band Score Calculator](https://admissionarena.com/tools/ielts-band-score-calculator)**  
-  Calculate overall and sectional IELTS band scores accurately, convert between test score scales, and set strategic targets tailored to your dream university requirements.
+## Notes
 
-- 💰 **[Cost of Studying Abroad Calculator](https://admissionarena.com/tools/cost-of-studying-abroad-calculator)**  
-  Estimate total study abroad expenses including tuition fees, accommodation, living expenses, visa fees, and health insurance across major destinations like the US, UK, Canada, Australia, and Europe.
+Our tools give estimates to support planning, not official decisions. Always confirm requirements with each university and the official government source.
 
----
-
-### 🌐 Key Resources & Guides
-- **University Profiles & Deadlines:** Up-to-date admission requirements, prerequisites, and program details.
-- **Student Visa Guidance:** Comprehensive checklists for US F-1, UK Student Route, Canada Study Permit, and Schengen student visas.
-- **Scholarships & Financial Aid:** Database of international merit-based and need-based funding opportunities.
-
----
-
-### 🔗 Connect With Us
-- **Website:** [https://admissionarena.com](https://admissionarena.com)
-- **YouTube:** [@AdmissionArenaOfficial](https://www.youtube.com/@AdmissionArenaOfficial)
-- **Instagram:** [@admissionarena](https://www.instagram.com/admissionarena/)
-- **Facebook:** [AdmissionArenaOfficial](https://www.facebook.com/AdmissionArenaOfficial)
+We also write practical guides on [Medium](https://medium.com/@admissionarena) and [Dev.to](https://dev.to/admissionarena).
